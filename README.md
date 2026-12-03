@@ -382,6 +382,8 @@ npm run dev:no-open
 <a id="license"></a>
 ## 📄 11. 라이선스
 
+[저작권 및 이용 허락 안내](COPYRIGHT.md)
+
 현재 이 저장소에는 별도의 `LICENSE` 파일과 공개 소프트웨어 라이선스가 없습니다. 별도의 이용 허락 없이 코드·디자인의 복제·재배포 권한이 부여되지 않습니다.
 
 © 2026 안정빈. All rights reserved.
